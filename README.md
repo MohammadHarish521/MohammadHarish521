@@ -9,7 +9,7 @@
 
 - My Agency [InfiniteStudio](https://www.infinitestudiox.art/)
 
-- My Portfolio [Portfolio](https://www.harish.lol/)
+- My Portfolio [Portfolio](https://www.harish.world/)
 
 - 👨‍💻 All of my projects are available at [https://github.com/MohammadHarish521](https://github.com/MohammadHarish521)
 
