@@ -7,7 +7,7 @@
 
 - 🌱 I’m currently learning **Solana, rust**
 
-- My Agency [InfiniteStudio](https://www.infinitestudiox.art/)
+- My Agency [InfiniteStudio](https://https://www.shadowrites.in/)
 
 - My Portfolio [Portfolio](https://www.harish.world/)
 
